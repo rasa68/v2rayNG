@@ -30,6 +30,7 @@ import com.v2ray.ang.ui.mobile.compose.SettingsSwitchItem
 import com.v2ray.ang.ui.mobile.compose.VersionInfoBlock
 import com.v2ray.ang.ui.mobile.compose.verticalScrollbar
 import com.v2ray.ang.util.Utils
+import com.v2ray.ang.ui.update.AppUpdateSheetHost
 import com.v2ray.ang.vm.CheckUpdateViewModel
 
 class CheckUpdateActivity : BaseComponentActivity() {

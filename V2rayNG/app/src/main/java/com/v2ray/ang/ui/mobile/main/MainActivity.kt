@@ -54,7 +54,7 @@ open class MainActivity : HelperBaseComponentActivity() {
     private val updateViewModel: AppUpdateViewModel by viewModels()
 
     private val mainViewModel: MainViewModel by viewModels {
-        MainViewModel.Factory(application, MainRepository(application as AngApplication))
+        MainViewModel.Factory(application)
     }
 
     private val requestVpnPermission =

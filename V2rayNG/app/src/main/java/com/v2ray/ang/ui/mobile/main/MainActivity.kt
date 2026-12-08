@@ -8,6 +8,7 @@ import android.view.KeyEvent
 import androidx.activity.compose.BackHandler
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.lifecycle.ViewModelProvider
 import androidx.compose.runtime.Composable
 import com.v2ray.ang.AppConfig
 import com.v2ray.ang.R
@@ -52,6 +53,10 @@ import com.v2ray.ang.vm.MainViewModel
 open class MainActivity : HelperBaseComponentActivity() {
 
     private val updateViewModel: AppUpdateViewModel by viewModels()
+
+    private val updateViewModel: AppUpdateViewModel by lazy {
+        ViewModelProvider(this)[AppUpdateViewModel::class.java]
+    }
 
     private val mainViewModel: MainViewModel by viewModels {
         MainViewModel.Factory(application)

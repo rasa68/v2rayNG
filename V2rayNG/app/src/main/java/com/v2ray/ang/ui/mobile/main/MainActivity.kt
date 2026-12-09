@@ -52,8 +52,6 @@ import com.v2ray.ang.vm.MainViewModel
 
 open class MainActivity : HelperBaseComponentActivity() {
 
-    private val updateViewModel: AppUpdateViewModel by viewModels()
-
     private val updateViewModel: AppUpdateViewModel by lazy {
         ViewModelProvider(this)[AppUpdateViewModel::class.java]
     }

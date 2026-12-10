@@ -57,6 +57,23 @@ enum class MainDestination(@DrawableRes val iconRes: Int, @StringRes val labelRe
     About(R.drawable.ic_about_24dp, R.string.title_about)
 }
 
+/** The upstream list of destinations, still used by the TV drawer. */
+internal val primaryDrawerItems = listOf(
+    MainDestination.Subscriptions,
+    MainDestination.PerAppProxy,
+    MainDestination.Routing,
+    MainDestination.UserAssets,
+    MainDestination.Settings
+)
+
+internal val drawerItems = primaryDrawerItems + listOf(
+    MainDestination.Promotion,
+    MainDestination.Logcat,
+    MainDestination.CheckUpdate,
+    MainDestination.BackupRestore,
+    MainDestination.About
+)
+
 /** Shown as round buttons with a label below, like the quick actions of Galaxy Store's menu. */
 private val quickActionItems = listOf(
     MainDestination.Subscriptions,

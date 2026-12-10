@@ -4,7 +4,7 @@ import android.app.Application
 import androidx.lifecycle.viewModelScope
 import com.v2ray.ang.AppConfig
 import com.v2ray.ang.handler.AppUpdateManager
-import com.v2ray.ang.ui.base.BaseViewModel
+import com.v2ray.ang.vm.BaseViewModel
 import com.v2ray.ang.util.LogUtil
 import kotlinx.coroutines.launch
 

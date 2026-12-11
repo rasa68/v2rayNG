@@ -357,7 +357,7 @@ class MainViewModel(
         // While the IP is still being looked up the second line is already there ("Checking IP…"), so the
         // text does not jump from one line to two when the address arrives.
         if (result.ipPending) {
-            return "$status\n${dataSource.getString(R.string.connection_test_checking_ip)}"
+            return "$status\n${getString(R.string.connection_test_checking_ip)}"
         }
         if (result.country == null && result.ipAddress == null) return status
 
@@ -395,7 +395,6 @@ class MainViewModel(
             MainAction.TestAllServers -> testAllRealPing(true)
             MainAction.TestRealAllServers -> testAllRealPing()
             MainAction.TestDownloadTimeAllServers -> testAllRealPing(downloadTime = true)
-            MainAction.CancelTesting -> cancelAllPing()
             MainAction.RemoveAllServers -> removeAllServerAsync()
             MainAction.RemoveDuplicateServers -> removeDuplicateServerAsync()
             MainAction.RemoveInvalidServers -> removeInvalidServerAsync()

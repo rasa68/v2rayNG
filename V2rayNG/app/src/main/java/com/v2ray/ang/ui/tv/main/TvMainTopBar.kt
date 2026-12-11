@@ -250,6 +250,7 @@ private fun MainMoreMenuAction.dispatch(onAction: (MainAction) -> Unit, onBulkDe
         MainMoreMenuAction.LocateSelected -> onAction(MainAction.LocateSelectedServer)
         MainMoreMenuAction.SortByTestResults -> onAction(MainAction.SortByTestResults)
         MainMoreMenuAction.TestAll -> onAction(MainAction.TestAllServers)
+        MainMoreMenuAction.TestAllDownloadTime -> onAction(MainAction.TestDownloadTimeAllServers)
         MainMoreMenuAction.TestAllRealPing -> onAction(MainAction.TestRealAllServers)
         MainMoreMenuAction.UpdateSubscriptions -> onAction(MainAction.UpdateSubscriptions)
     }
